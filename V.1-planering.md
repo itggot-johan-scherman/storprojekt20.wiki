@@ -1,0 +1,1 @@
+En reviewpage där (antagligen en, kanske fler) användare kan lägga upp recensioner av t.ex. film, spel, musik osv. och sätta betyg. Många till många-relationer uppnås genom genrer; en produkt kan ha flera genrer etc.
