@@ -1,0 +1,1 @@
+Målat upp ER-diagram, skapat en databas och börjat utforma en inloggningssida. Har gjort en tillfällig (otestad) admin-inloggning då jag inte vill använda det trasiga inloggningssystemet jag använde i mitt förra projekt.
