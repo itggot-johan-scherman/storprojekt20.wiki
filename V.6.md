@@ -1,0 +1,2 @@
+Jag började göra ett system som låter användaren skriva en recension och samtidigt lägga till en titel eller genre.
+Sinatraa tycks av någon anledning inte kunna förstå vad 'execute' (db.execute) innebär så det blir nästa problem att hantera.
