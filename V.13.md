@@ -1,0 +1,2 @@
+Då jag och Emil inte varit på samma lektion under flera veckors tid har jag idag pratat med honom och diskuterat. Visade min interface och vi sa att mitt fokus borde vara att göra färdigt denna innan jag arbetar med MVC och annat.
+Jobbade med CRUD och själva review-systemet.
