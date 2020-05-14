@@ -1,0 +1,4 @@
+Fullständiggjort komplettering. Tillade DELETE ON CASCADEliknande funktionalitet genom att ta bort data från både users och reviews då en user blir raderad. Färdigställde fullständig funktionalitet med en många-många-relation på planerat vis. Har även uppdaterat mitt ER-diagram för att visa många-många-relationen och infört i projektplan.md
+
+DISKUSSION:
+Överlag ett högst lyckat projekt som uppnått A-nivå. Däremot har avsaknandet av kunskaper samt en planerad struktur i början av projektet gjort att min kod inte är så effektiv som möjligt då jag kunde använt mig av t.ex. inner join för att inte haft behöva repetera rader i olika funktioner. Repeterade funktioner i olika routes hade antagligen också kunnat undvikas. Stora avbrott mellan arbete har också lett till förvirring i förståendet av min egen kod och eventuella buggar.
