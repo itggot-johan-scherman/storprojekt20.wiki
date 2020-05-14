@@ -1,4 +1,4 @@
 Hade diskussion med Emil om vad som skall kompletteras för A-nivå: 
 Fullständig dokumentation i projektplan.md, detaljerad dokumentation av kompletteringsprocessen i wiki, rättat misstag i följandet av MVC-standarden(session i model), införd tabell för en många-många relation(en titel kan ha flera genrer, en genre kan innehålla flera titlar) i databas och ER-diagram, samt tillagd ON DELETE-CASCADE funktion för att ta bort en användare och all dess relaterade data.
 
-Har sett till att MVC följs till fullo samt inlett införande av en många-många-relation. Har även ritat skisser av mina sidor och lagt in i projektplan.md
+Har ritat skisser av mina sidor och lagt in i projektplan.md. Har även sett till att MVC följs till fullo genom att ta bort sessions i model.rb, samt inlett införande av en många-många-relation. Tänker mig att jag kan skriva om min kontrollering av om inskriven genre finns och inläggandet av den i db, och med hjälp av iterativa loops kolla relationerna mellan titeln och varje enskild genre som har blivit inskickad.
