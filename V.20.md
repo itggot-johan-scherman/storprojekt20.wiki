@@ -1,0 +1,1 @@
+Fullständiggjort komplettering. Tillade DELETE ON CASCADEliknande funktionalitet genom att ta bort data från både users och reviews då en user blir raderad. Färdigställde fullständig funktionalitet med en många-många-relation på planerat vis.
